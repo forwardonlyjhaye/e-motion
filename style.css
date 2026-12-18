@@ -20,3 +20,14 @@ p,li{color:var(--ink)}
 a{color:inherit}
 footer{border-top:1px solid var(--line);padding:22px 0 40px;font-size:14px;color:var(--stone)}
 svg.logo{width:24px;height:24px;margin-right:-6px}
+.lede{font-size:19px;color:var(--stone);margin:0 0 8px}
+.tips{padding:0;list-style:none;display:grid;gap:10px;margin:12px 0}
+.tips li{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 18px}
+.cta{border-radius:24px}.cta p{margin:0 0 12px}.cta p:last-child{margin:0}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.store{display:inline-block;background:#111311;color:#F6F6F1;text-decoration:none;font-weight:700;font-size:15px;padding:12px 18px;border-radius:999px}
+.store:hover{background:#2a2e28}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .store{background:#C4F23C;color:#111311}}
+.note{border-left:4px solid #C4F23C;padding:4px 0 4px 14px}
+.more{padding-left:20px}.more li{margin:6px 0}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .crisis{border:1px solid #2A2D27}}
