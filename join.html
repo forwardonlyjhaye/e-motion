@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Someone saved you a seat · E-Motion Chat</title>
+<meta name="description" content="A host on E-Motion Chat invited you to their circle. Real people, talking about real feelings.">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#C4F23C">
+<meta property="og:title" content="Someone saved you a seat">
+<meta property="og:description" content="A host on E-Motion Chat invited you to their circle.">
+<meta property="og:image" content="https://emotion.forwardonlyllc.com/assets/og.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:#C4F23C;color:#111311;font:17px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%}
+.page{min-height:100%;max-width:460px;margin:0 auto;display:flex;flex-direction:column;padding:max(28px,env(safe-area-inset-top)) 24px max(22px,env(safe-area-inset-bottom))}
+.name{font-weight:800;font-size:19px;letter-spacing:-.4px;text-decoration:none;color:inherit}
+.middle{flex:1;display:flex;flex-direction:column;justify-content:center;padding:36px 0}
+h1{font-size:clamp(34px,10vw,44px);line-height:1.04;letter-spacing:-1.4px;margin:0;font-weight:800;text-wrap:balance}
+.middle p{margin:14px 0 0;font-size:18px;max-width:24em}
+.go{display:flex;align-items:center;justify-content:center;min-height:58px;border-radius:29px;padding:8px 24px;font-size:18px;font-weight:700;text-align:center;text-decoration:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:transform .12s ease-out}
+.go:active{transform:scale(.97)}
+.go:focus-visible,a:focus-visible{outline:3px solid #111311;outline-offset:3px}
+.dark{background:#111311;color:#fff}
+.light{background:#fff;color:#111311}
+.or{margin:20px 0 10px;text-align:center;font-weight:600}
+.shops{display:grid;gap:10px}
+.after{margin:12px 0 0;text-align:center;font-size:15px}
+.help{margin:26px 0 0;padding-top:16px;border-top:1.5px solid rgba(17,19,17,.16);font-size:14px;text-align:center}
+.help a{font-weight:700;color:inherit}
+@media (prefers-reduced-motion:reduce){.go{transition:none}}
+</style>
+</head>
+<body>
+<div class="page">
+  <a class="name" href="./">E-Motion Chat</a>
+
+  <main class="middle">
+    <h1 id="title" data-t="title">Someone saved you a seat</h1>
+    <p id="text" data-t="text">A host invited you to their circle: a small group that talks about real feelings. You can just listen.</p>
+  </main>
+
+  <div id="open-part">
+    <a class="go dark" id="open" href="./" data-t="open">Open in the app</a>
+    <p class="or" data-t="or">Don't have it yet?</p>
+  </div>
+  <div class="shops">
+    <a class="go light" id="ios" href="https://apps.apple.com/us/app/e-motion-chat/id6818756614" data-t="ios">Get it for iPhone</a>
+    <a class="go light" id="android" href="https://play.google.com/store/apps/details?id=com.forwardonlyjhaye.emotionchat" data-t="android">Get it for Android</a>
+  </div>
+  <p class="after" id="after" data-t="after">Once it's on your phone, come back here and tap Open in the app.</p>
+
+  <p class="help"><span data-t="help">Need help right now? In the US, call or text 988. Anywhere else:</span> <a href="https://findahelpline.com" rel="noopener">findahelpline.com</a></p>
+</div>
+
+<script>
+(function () {
+  var words = {
+    es: {
+      page: "Alguien te guardó un lugar · E-Motion Chat",
+      title: "Alguien te guardó un lugar",
+      text: "Un anfitrión te invitó a su círculo: un grupo pequeño que habla de lo que siente de verdad. Puedes solo escuchar.",
+      open: "Abrir en la app", or: "¿Aún no la tienes?", ios: "Descargar para iPhone", android: "Descargar para Android",
+      after: "Cuando la tengas en tu teléfono, vuelve aquí y toca Abrir en la app.",
+      help: "¿Necesitas ayuda ahora? En EE. UU., llama o escribe al 988. En cualquier otro lugar:",
+      lost: "Este enlace no está completo", lostText: "Pídele al anfitrión que te lo envíe de nuevo. Mientras tanto, puedes conocer la app."
+    },
+    fr: {
+      page: "Quelqu'un vous a gardé une place · E-Motion Chat",
+      title: "Quelqu'un vous a gardé une place",
+      text: "Un hôte vous invite dans son cercle : un petit groupe qui parle de ce qu'il ressent vraiment. Vous pouvez simplement écouter.",
+      open: "Ouvrir dans l'app", or: "Vous ne l'avez pas encore ?", ios: "Télécharger pour iPhone", android: "Télécharger pour Android",
+      after: "Une fois l'app installée, revenez ici et touchez Ouvrir dans l'app.",
+      help: "Besoin d'aide tout de suite ? Aux États-Unis, appelez ou écrivez au 988. Partout ailleurs :",
+      lost: "Ce lien n'est pas complet", lostText: "Demandez à l'hôte de vous le renvoyer. En attendant, vous pouvez découvrir l'app."
+    },
+    pt: {
+      page: "Alguém guardou um lugar para você · E-Motion Chat",
+      title: "Alguém guardou um lugar para você",
+      text: "Um anfitrião convidou você para o círculo dele: um grupo pequeno que fala do que sente de verdade. Você pode só ouvir.",
+      open: "Abrir no app", or: "Ainda não tem?", ios: "Baixar para iPhone", android: "Baixar para Android",
+      after: "Quando o app estiver no seu celular, volte aqui e toque em Abrir no app.",
+      help: "Precisa de ajuda agora? Nos EUA, ligue ou mande mensagem para 988. Em qualquer outro lugar:",
+      lost: "Este link não está completo", lostText: "Peça ao anfitrião para enviar de novo. Enquanto isso, você pode conhecer o app."
+    }
+  };
+  var $ = function (id) { return document.getElementById(id); };
+  var lang = (navigator.language || "en").slice(0, 2).toLowerCase(), t = words[lang];
+  if (t) {
+    document.documentElement.lang = lang;
+    document.title = t.page;
+    document.querySelectorAll("[data-t]").forEach(function (el) { el.textContent = t[el.dataset.t]; });
+  }
+
+  // Only a well-formed code ever goes into the link: 6 to 40 letters and numbers, the same rule as the app.
+  var code = (new URLSearchParams(location.search).get("c") || location.pathname.split("/join/")[1] || "").trim().toLowerCase();
+  if (/^[a-z0-9]{6,40}$/.test(code)) {
+    $("open").href = "emotionchat://join/" + code;
+  } else {
+    $("title").textContent = t ? t.lost : "This link isn't complete";
+    $("text").textContent = t ? t.lostText : "Ask the host to send it again. You can look around the app in the meantime.";
+    $("open-part").hidden = true;
+    $("after").hidden = true;
+  }
+
+  // On a phone, show only the store that fits it.
+  var phone = navigator.userAgent, apple = /iPhone|iPad|iPod/.test(phone) || (/Macintosh/.test(phone) && navigator.maxTouchPoints > 1);
+  if (apple) $("android").hidden = true;
+  else if (/Android/.test(phone)) $("ios").hidden = true;
+})();
+</script>
+</body>
+</html>
